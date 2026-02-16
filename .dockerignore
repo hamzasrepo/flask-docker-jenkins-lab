@@ -1,0 +1,17 @@
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.env/
+
+# VSCode
+.vscode/
+
+# Tests
+tests/

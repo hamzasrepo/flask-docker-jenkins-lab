@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+.env/
+
+# VSCode
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Jenkins build artifacts
+build/
+dist/
