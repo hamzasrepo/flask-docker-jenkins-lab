@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://repo-url.git'
+                git 'https://github.com/hamzasrepo/flask-docker-jenkins-lab.git'
             }
         }
 
